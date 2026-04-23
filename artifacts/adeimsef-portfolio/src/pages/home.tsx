@@ -1,6 +1,6 @@
 import React from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { SiYoutube, SiX, SiInstagram } from "react-icons/si";
+import { SiYoutube, SiX, SiInstagram, SiSubstack } from "react-icons/si";
 import { ArrowRight, Play, PenTool, Video, Eye, Compass, ChevronDown } from "lucide-react";
 
 import mascot from "@assets/j9gap4_1776951946223.jpg";
@@ -95,19 +95,19 @@ export default function Home() {
           >
             I explore money, power, and the hidden shifts that shape who really runs the game.
           </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 1.2 }}
-            className="mt-20 absolute bottom-12"
-          >
-            <a href="#manifesto" className="text-muted-foreground hover:text-white transition-colors flex flex-col items-center gap-3 group">
-              <span className="text-xs uppercase tracking-[0.3em]">Scroll to Uncover</span>
-              <ChevronDown className="w-6 h-6 group-hover:translate-y-2 transition-transform" />
-            </a>
-          </motion.div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 1.2 }}
+          className="absolute bottom-12 left-1/2 -translate-x-1/2 z-10"
+        >
+          <a href="#manifesto" className="text-muted-foreground hover:text-white transition-colors flex flex-col items-center gap-3 group">
+            <span className="text-xs uppercase tracking-[0.3em]">Scroll to Uncover</span>
+            <ChevronDown className="w-6 h-6 group-hover:translate-y-2 transition-transform" />
+          </a>
+        </motion.div>
       </section>
 
       {/* 2. Manifesto Section */}
@@ -341,6 +341,9 @@ export default function Home() {
                 </a>
                 <a href="https://youtube.com/@adeimsef" target="_blank" rel="noopener noreferrer" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-[#FF0000] hover:bg-[#FF0000]/20 hover:text-white transition-all duration-300 group">
                   <SiYoutube className="w-6 h-6 text-muted-foreground group-hover:text-white transition-colors" />
+                </a>
+                <a href="https://substack.com/@adeimsef" target="_blank" rel="noopener noreferrer" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-[#FF6719] hover:bg-[#FF6719]/20 hover:text-white transition-all duration-300 group">
+                  <SiSubstack className="w-6 h-6 text-muted-foreground group-hover:text-white transition-colors" />
                 </a>
               </div>
             </div>
