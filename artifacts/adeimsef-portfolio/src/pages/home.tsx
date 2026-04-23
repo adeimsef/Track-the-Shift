@@ -51,7 +51,7 @@ export default function Home() {
       </nav>
 
       {/* 1. Hero Section */}
-      <section className="relative h-screen flex flex-col items-center justify-center overflow-hidden">
+      <section className="relative h-screen flex flex-col items-center overflow-hidden">
         <motion.div 
           className="absolute inset-0 z-0"
           style={{ y: yHero, opacity: opacityHero }}
@@ -64,12 +64,12 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/80 to-background" />
         </motion.div>
 
-        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto flex flex-col items-center mt-20">
+        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto flex flex-col items-center justify-center flex-1 pt-24 pb-28">
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.5, ease: "easeOut" }}
-            className="w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden border border-primary/30 mb-10 shadow-[0_0_80px_rgba(153,51,255,0.4)] relative group"
+            className="w-36 h-36 md:w-44 md:h-44 rounded-full overflow-hidden border border-primary/30 mb-6 shadow-[0_0_80px_rgba(153,51,255,0.4)] relative group"
           >
             <div className="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 group-hover:bg-transparent transition-colors duration-700" />
             <img src={mascot} alt="Adeimsef Silhouette" className="w-full h-full object-cover grayscale-[50%] group-hover:grayscale-0 transition-all duration-700 scale-105" />
@@ -79,7 +79,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="text-6xl md:text-9xl font-display font-black tracking-tighter leading-[0.9]"
+            className="text-6xl md:text-8xl font-display font-black tracking-tighter leading-[0.9]"
           >
             Track the <span className="text-primary relative inline-block">
               Shift.
@@ -91,7 +91,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6, ease: "easeOut" }}
-            className="mt-8 text-xl md:text-3xl text-muted-foreground max-w-3xl font-light leading-relaxed"
+            className="mt-6 text-xl md:text-2xl text-muted-foreground max-w-3xl font-light leading-relaxed"
           >
             I explore money, power, and the hidden shifts that shape who really runs the game.
           </motion.p>
