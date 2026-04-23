@@ -244,13 +244,17 @@ export default function Home() {
               
               <div className="flex flex-col sm:flex-row gap-6">
                 <a 
-                  href="#" 
+                  href="https://youtube.com/@adeimsef"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-white text-black px-8 py-5 rounded-full font-bold text-lg hover:bg-primary hover:text-white hover:scale-105 transition-all duration-300"
                 >
                   Watch Latest Video <Play className="w-5 h-5 fill-current" />
                 </a>
                 <a 
-                  href="#" 
+                  href="https://youtube.com/@adeimsef?sub_confirmation=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-transparent text-white border border-white/20 px-8 py-5 rounded-full font-bold text-lg hover:bg-white/10 transition-all duration-300"
                 >
                   Subscribe Channel
@@ -329,10 +333,10 @@ export default function Home() {
                 Initiate Contact
               </a>
               <div className="flex items-center gap-4">
-                <a href="#" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-primary hover:bg-primary/20 hover:text-white transition-all duration-300 group">
+                <a href="https://x.com/adeimsef" target="_blank" rel="noopener noreferrer" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-primary hover:bg-primary/20 hover:text-white transition-all duration-300 group">
                   <SiX className="w-6 h-6 text-muted-foreground group-hover:text-white transition-colors" />
                 </a>
-                <a href="#" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-primary hover:bg-primary/20 hover:text-white transition-all duration-300 group">
+                <a href="https://instagram.com/adeimsef" target="_blank" rel="noopener noreferrer" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-primary hover:bg-primary/20 hover:text-white transition-all duration-300 group">
                   <SiInstagram className="w-6 h-6 text-muted-foreground group-hover:text-white transition-colors" />
                 </a>
                 <a href="https://youtube.com/@adeimsef" target="_blank" rel="noopener noreferrer" className="w-16 h-16 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:border-[#FF0000] hover:bg-[#FF0000]/20 hover:text-white transition-all duration-300 group">
